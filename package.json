@@ -2,18 +2,13 @@
   "name": "@org/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {
-    "test": "nx run scripts:serve --watch=false"
-  },
+  "scripts": {},
   "private": true,
   "dependencies": {
-    "@nx/esbuild": "^21.4.1"
+    "date-fns": "^4.1.0"
   },
   "devDependencies": {
     "@nx/js": "21.4.1",
-    "@swc-node/register": "~1.9.1",
-    "@swc/core": "~1.5.7",
-    "@swc/helpers": "~0.5.11",
     "nx": "21.4.1",
     "tslib": "^2.3.0",
     "typescript": "~5.8.2"
