@@ -1,0 +1,26 @@
+{
+  "name": "scripts",
+  "sourceRoot": "packages/scripts/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "outputPath": "dist/packages/scripts",
+        "main": "packages/scripts/src/test.ts",
+        "tsConfig": "packages/scripts/tsconfig.json"
+      }
+    },
+    "serve": {
+      "executor": "@nx/js:node",
+      "options": {
+        "buildTarget": "scripts:build"
+      },
+      "configurations": {
+        "foo": {
+          "args": ["--foo=bar"]
+        }
+      }
+    }
+  }
+}
